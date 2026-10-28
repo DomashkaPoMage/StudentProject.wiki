@@ -5,5 +5,6 @@
 - Windows 10 или Windows 11;
 - Visual Studio Code;
 - Git;
-- Team Foundation Server 2018;
+- GitHub для совместной разработки;
+- GitHub Actions для автоматизации сборки и тестирования;
 - современный браузер.
